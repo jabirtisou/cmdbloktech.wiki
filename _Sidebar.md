@@ -1,5 +1,5 @@
-[Project Tech ](https://www.google.com)
+[Project Tech ](https://github.com/jabirtisou/CMDBlokTech/wiki/Project-Tech)
 <br>
-[Front End](https://www.google.com)
+[Front End](https://github.com/jabirtisou/CMDBlokTech/wiki/Front-End)
 <br>
-[Back End ](https://www.google.com)
+[Back End ](https://github.com/jabirtisou/CMDBlokTech/wiki/Back-End)
