@@ -1,6 +1,6 @@
 ## Home
 * [Home](https://github.com/jabirtisou/CMDBlokTech/wiki)
-* [Ideas & Concept](https://github.com/jabirtisou/CMDBlokTech/wiki/Back-End)
+* [Back End](https://github.com/jabirtisou/CMDBlokTech/wiki/Back-End)
 * [Front End](https://github.com/jabirtisou/CMDBlokTech/wiki/Front-End)
 
 ## Concept
