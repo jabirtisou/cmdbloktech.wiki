@@ -1,1 +1,1 @@
-Ideas & Concept
+Ik ga een date matching app maken die gebruikers bij elkaar matcht door te beoordelen met een like of een dislike op basis van hun profielgegevens.
