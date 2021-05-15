@@ -28,56 +28,63 @@ Alle JavaScript waardes hebben properties behalve null en undefined. Als je deze
 
 Elke string heeft de property toUpperCase en toLowerCase property. Bij toUpperCase krijg je een string terug in hoofdletters. En bij toLowerCase krijg je een string terug in kleine letters.
 
-`let boom = "Boom";`
+```
+let boom = "Boom";
 
-`console.log(boom.toUpperCase());` → BOOM
+console.log(boom.toUpperCase()); → BOOM
 
-`console.log(boom.toLowerCase());` → boom
+console.log(boom.toLowerCase()); → boom
+```
 
 Met een push method voeg je waarden toe aan een array. 
 
-`let getallenLijst = [1, 2, 3];`
+```
+let getallenLijst = [1, 2, 3];
 
-`getallenLijst.push(4);`
+getallenLijst.push(4);
 
-`getallenLijst.push(5);`
+getallenLijst.push(5);
 
-`console.log(getallenLijst);` → [1, 2, 3, 4, 5]
+console.log(getallenLijst); → [1, 2, 3, 4, 5]
+```
 
 Met een pop method verwijder je de laatste waarde uit een array.
 
-`console.log(getallenLijst.pop());` → 5
+```
+console.log(getallenLijst.pop()); → 5
 
-`console.log(getallenLijst);` → [1, 2, 3, 4]
-
+console.log(getallenLijst); → [1, 2, 3, 4]
+```
 
 ## Objects
 
 Waardes van een object is een verzameling van properties. Om een object te maken, gebruik je accolades als uitdrukking.
 
-`let mijnAuto = {`
+```
+let mijnAuto = {
+    merk: 'Mercedes',
+    model: 'C Klasse',
+    bouwJaar: 2012,
+}
 
-  `merk : 'Mercedes',`
-
-  `model : 'C Klasse',`
-
-  `bouwJaar : 2012,`
-
-  `}`
-
-`console.log(mijnAuto.merk); → Mercedes`
+console.log(mijnAuto.merk); → Mercedes
+```
 
 Met de delete operator verwijder je de aangewezen property uit een object.
 
-`delete mijnAuto.bouwJaar`
+```
+delete mijnAuto.bouwJaar
 
-`console.log(mijnAuto.bouwJaar);` → undefined
+console.log(mijnAuto.bouwJaar); → undefined
+```
 
 Met de in operator vraag je of de aangewezen property aanwezig is in het object.
 
-`console.log("bouwJaar" in anObject);` → false
+```
+console.log("bouwJaar" in anObject); → false
 
-`console.log("merk" in anObject);` → true
+console.log("merk" in anObject); → true
+```
 
 ## Array loops
 
@@ -85,32 +92,39 @@ Door middel van loops kan je elke waarde tonen van een array.
 
 Methode 1:
 
-`for (let i = 0; i < klassenLijst.length; i++) {`
+```
+for (let i = 0; i < klassenLijst.length; i++) {
 
-  `let naam = klassenLijst[i];`
+    let naam = klassenLijst[i];
 
-  `console.log(naam[i]);`
+    console.log(naam[i]);
 
-`}`
+}
+```
 
 Methode 2:
 
-`for (let naam of klassenLijst) {`
+```
+for (let naam of klassenLijst) {
 
-  `console.log(${"entry.naam.length"} naam.);`
+    console.log($ {
+            "entry.naam.length"
+        }
+        naam.);
 
-`}`
-
+}
+```
 ## JSON
 
 JSON wordt gebruikt als data opslag en communicate format op het web, ook in andere programmeertalen dan JavaScript.
 JSON lijkt op JS als het gaat om arrays en objecten schrijven met een paar verschillen. Alle property's doe je met dubbel quotes "".
 
-`{`
+```
+{
   `"squirrel": false,`
   `"events": ["work", "touched tree", "pizza", "running"]`
-`}`
-
+}
+```
 En alleen simpele data expressions zijn toegestaan geen functions calls, bindings of commentaar
 
 # Chapter 13: JavaScript and the Browser
