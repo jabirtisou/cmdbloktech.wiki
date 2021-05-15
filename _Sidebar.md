@@ -31,7 +31,7 @@
 * [Codeplan](https://github.com/jabirtisou/cmdbloktech/wiki/Codeplan)
 * [Week 3: Chapter 5 summary](https://github.com/jabirtisou/cmdbloktech/wiki/Week-3:-Chapter-5-summary)
 * [Scope and Context](https://github.com/jabirtisou/cmdbloktech/wiki/Scope-and-Context)
-* [Hoisting and Closures](https://github.com/jabirtisou/cmdbloktech/wiki/Week-4:-Hoisting-en-Closures)
+* [Week 4: Hoisting and Closures](https://github.com/jabirtisou/cmdbloktech/wiki/Week-4:-Hoisting-en-Closures)
 
 
 ## Meta 
