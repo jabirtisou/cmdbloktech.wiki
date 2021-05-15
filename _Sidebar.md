@@ -26,8 +26,11 @@
 
 ## Front-end 2
 * [Week 1: Chapter 4, 13, 14 summaries](https://github.com/jabirtisou/cmdbloktech/wiki/Week-1:-Chapter-4,-13,-14-summaries)
+* [Progressive Enhancement Findings](https://github.com/jabirtisou/cmdbloktech/wiki/Progressive-Enhancement-Findings)
 * [Week 2: Chapter 15, 18 summaries](https://github.com/jabirtisou/cmdbloktech/wiki/Week-2:-Chapter-15,-18-summaries)
+* [Codeplan](https://github.com/jabirtisou/cmdbloktech/wiki/Codeplan)
 * [Week 3: Chapter 5 summary](https://github.com/jabirtisou/cmdbloktech/wiki/Week-3:-Chapter-5-summary)
+* [Scope and Context](https://github.com/jabirtisou/cmdbloktech/wiki/Scope-and-Context)
 
 
 ## Meta 
