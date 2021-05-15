@@ -1,0 +1,1 @@
+Week 2: Chapter 15, 18 summaries
