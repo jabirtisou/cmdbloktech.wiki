@@ -162,5 +162,5 @@ De querySelector geeft het eerste element in het document dat overeenkomt met de
 
 De querySelectorAll methode, wat gedefinieerd is op zowel het document object als element nodes, neemt een selector string en geeft een NodeList terug met alle elementen waarmee het overeenkomt.
 
-### Chapter 15 Handling Events
+
 
