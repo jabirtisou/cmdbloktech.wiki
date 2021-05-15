@@ -1,7 +1,7 @@
 ## Home
 * [Home](https://github.com/jabirtisou/CMDBlokTech/wiki)
 * [Back End](https://github.com/jabirtisou/CMDBlokTech/wiki/Back-End)
-* [Front End](https://github.com/jabirtisou/CMDBlokTech/wiki/Front-End)
+
 
 ## Concept
 * [Ideas & Concept](https://github.com/jabirtisou/CMDBlokTech/wiki/Ideas-&-Concept)
@@ -23,6 +23,12 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/jabirtisou/CMDBlokTech/wiki/Javascript-concepts)
 * [Component](https://github.com/jabirtisou/CMDBlokTech/wiki/Component)
+
+## Front-end 2
+* [Week 1: Chapter 4, 13, 14 summaries](https://github.com/jabirtisou/cmdbloktech/wiki/Week-1:-Chapter-4,-13,-14-summaries)
+* [Week 2: Chapter 15, 18 summaries](https://github.com/jabirtisou/cmdbloktech/wiki/Week-2:-Chapter-15,-18-summaries)
+* [Week 3: Chapter 5 summary](https://github.com/jabirtisou/cmdbloktech/wiki/Week-3:-Chapter-5-summary)
+
 
 ## Meta 
 * [Feedback](https://github.com/jabirtisou/CMDBlokTech/wiki/Feedback)
