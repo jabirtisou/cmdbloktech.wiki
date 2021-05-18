@@ -8,9 +8,12 @@ De visuele hierarchie van de dataing apps ga ik meenemen in het design. Voor de 
 
 ## Kleuren
 
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/color1.png" width="20%" />
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/color2.png" width="20%" />
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/public/images/soccerbtn.svg" />
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/public/images/closebtn.svg" />
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Nav.png" />
+
 
 
 
