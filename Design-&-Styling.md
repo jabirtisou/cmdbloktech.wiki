@@ -6,7 +6,15 @@ Om het een voetbal stijl te geven ga ik blauwe kleuren gebruiken. Blauw is een v
 
 De visuele hierarchie van de dataing apps ga ik meenemen in het design. Voor de styling neem ik de blauwe kleuren mee van het voetbal.
 
-***
+## Kleuren
+
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/public/images/soccerbtn.svg" />
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/public/images/closebtn.svg" />
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Nav.png" />
+
+
+
+## Moodboard
 
 <img src="https://warzshkurd.com/wp-content/uploads/2021/04/uefa_champions_league_00.jpg" width="33%" />
 <img src="https://i.pinimg.com/736x/cd/30/ab/cd30abab77597be7215cc1fad7662196.jpg" width="33%" />
