@@ -9,4 +9,10 @@ Als je niet bent terug geliket= Pending!
 
 
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Wireframe1.png" width="33%" />
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Wireframe3.png" width="33%" />
+
+***
+
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Wireframe2.png" width="33%" />
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Wireframe4.png" width="33%" />
+
