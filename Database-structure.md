@@ -1,1 +1,1 @@
-Database structure
+<img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/Database.png" />
