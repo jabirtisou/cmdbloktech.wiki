@@ -16,7 +16,7 @@ Ik gebruik op dit moment VSCodium. Ik heb eerder gewerkt met Visual Studio Code 
 
 ## Mijn Code Editor Thema
 
-Cobalt2 Theme Official met VSCode Great Icons.
+Cobalt2 Theme Official met VSCode Great Icons. Ik vind de blauwe kleuren super fijn. En de letterkleuren opvallend omdat ik soms een beetje last kan hebben van kleurenblind.
 
  
 <img src="https://github.com/jabirtisou/cmdbloktech/blob/main/wiki_images/VSCODIUM.png" />
