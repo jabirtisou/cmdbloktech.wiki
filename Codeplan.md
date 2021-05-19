@@ -1,4 +1,4 @@
-Ik heb een codeplan opgesteld voor mijn pagina's om progressive enhancement op te stellen. Op deze pagina verschijnen de gebruikers die je kan liken en disliken. De ander pagina verschijnt en de match lijst die ontstaat als je gebruikers een like geeft.
+Ik heb een codeplan opgesteld voor mijn pagina's om progressive enhancement op te stellen. Op deze pagina verschijnen de gebruikers die je kan liken en disliken. De ander pagina verschijn de match lijst die ontstaat als je gebruikers een like geeft.
 
 
 ##  HTML:
