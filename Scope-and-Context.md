@@ -75,8 +75,17 @@ Bij een block scope is de var niet bruikbaar. Alleen de let en de const zijn toe
 
 # Context
 
-Scope en context worden vaak door elkaar gehaald. Als er wordt gepraat over scope dan heeft het te maken met de toegang binnen functies. Context heeft te maken met de Object. De waarde binnen een objects waar iets wordt uitgevoerd. Met `this` wordt die waarde gerepresenteerd. Zoals wij dat doen met de letterlijke betekenis van this dus met 'dit'.
+Scope en context worden vaak door elkaar gehaald. Als er wordt gepraat over scope dan heeft het te maken met de toegang binnen functies. Context heeft te maken met de Object. De waarde binnen een object waar iets wordt uitgevoerd. 
 
+Met `this` kan je de waarde van de object representeren. Zoals wij dat doen met de letterlijke betekenis van this dus met 'dit'.
+
+In de voorbeeld hieronder wordt de auto.bouwjaar() functie aangeroepen die in het object staat. In het object zit de console.log. In de console log wordt `this` gebruikt om het merk en bouwjaar aan te roepen binnen het object Auto. Dit zou je kunnen zien als:
+
+this.merk = auto.merk
+
+this.bouwjaar = auto.bouwjaar
+
+Je ziet dat `this` ervoor zorgt dat de object wordt gerepresenteerd. De object is auto.
 
 ```
 var auto = {
@@ -91,11 +100,61 @@ var auto = {
 auto.merkBouwjaar(); // Console: De auto Mercedes heeft een bouwjaar van 2019
 ```
 
-In dit voorbeeld wordt de auto.bouwjaar() functie aangeroepen die in het object staat. In het object zit de console.log. In de console log wordt this gebruikt om het merk en bouwjaar aan te roepen binnen het object. Dit zou je kunnen zien als:
 
-this.merk = auto.merk
+### Call
 
-this.bouwjaar = auto.bouwjaar
+Door middel van een call kan je losse functies en objects met elkaar binden om `this` te kunnen gebruiken. Je ziet in de voorbeeld hieronder dat in de functie welkeAuto een log wordt uitgevoerd met `this.merk` erin. Maar de merk kan niet getoond worden omdat de functie los staat van het object waar auto in staat. Dus met een call zorgen we ervoor dat de functie het object gebruikt om merk te tonen.
+
+```
+var welkeAuto = () ={
+ console.log(‘De Auto is een  ’ + this.merk);
+});
+var auto = {
+    merk: 'Mercedes',
+    bouwjaar: '2019'
+};
+
+welkeAuto.call(auto)
+```
+
+### Apply
+
+Apply wordt gebruikt net als een call. Maar de apply is speciaal om meerdere argumenten mee te geven aan functies zoals arrays. 
+
+```
+var mijnGarage = function(auto1, auto2, auto3) {
+    console.log('In mijn garage heb ik drie auto's staan: ' + auto1+ ', ' + auto2+ ', ' + 'auto3 + '.');
+};
+
+var autos = ['Mercedes A klasse', 'Volkswagen Golf', 'Audi a4']
+
+mijnGarage.apply(autos)
+
+```
+
+### Bind
+
+
+When called on a function, .bind() sets a this context and returns a new function of the same name with a bound this context.
+
+Wat bind anders maakt van apply en call is dat je bij bind een nieuw functie gebruikt in plaats van dat je de oorspronkelijke functie gebruikt. 
+
+```
+var welkeAuto = function () {
+ console.log('De Auto is een  ' + this.merk);
+};
+
+var auto = {
+ merk: 'Mercedes'
+}
+
+var welkeAuto = welkeAuto.bind(auto);
+welkeAuto(); // Console: De auto is een mercedes
+
+```
+Nu elke keer wanneer welkeAuto() uitgevoerd wordt zal er Mercedes getoond worden omdat this gebonden is met auto.
+## Bronnen
 
 * freeCodeCamp.org. (2020, 1 juni). How to understand the keyword this and context in JavaScript. https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/
 * MDN. (2021, 5 mei). This - JavaScript | MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+* How to Eyeball Your ‘This’ Context in Javascript by zach.dev https://gist.github.com/zcaceres/2a4ac91f9f42ec0ef9cd0d18e4e71262
