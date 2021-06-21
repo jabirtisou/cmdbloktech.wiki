@@ -20,9 +20,7 @@
 ## Server-side
 * [Templating engine](https://github.com/jabirtisou/CMDBlokTech/wiki/Templating-engine)
 * [Database structure](https://github.com/jabirtisou/CMDBlokTech/wiki/Database-structure)
-## Client-side
-* [JavaScript concepts](https://github.com/jabirtisou/CMDBlokTech/wiki/Javascript-concepts)
-* [Component](https://github.com/jabirtisou/CMDBlokTech/wiki/Component)
+
 
 ## Front-end 2
 * [Week 1: Chapter 4, 13, 14 summaries](https://github.com/jabirtisou/cmdbloktech/wiki/Week-1:-Chapter-4,-13,-14-summaries)
